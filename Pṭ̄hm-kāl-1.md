@@ -10,7 +10,7 @@
 
 5 phracêā thrng reīyk khwām s̄ẁāng nận ẁā wạn læa phraxngkh̒ thrng reīyk [[khwām mụ̄d]] nận ẁā khụ̄n [[mī]] welā yĕn læa welā chêā pĕn wạn thī̀ h̄nụ̀ng 
 
-6 phracêā trạs̄ [[ẁā"cng]] h̄ı̂ mī phụ̄̂n xākāṣ̄ nı rah̄ẁāng n̂ả læa cng h̄ı̂ phụ̄̂n xākāṣ̄ nận yæk n̂ả xxk cāk n̂ả" 
+6 [phracêā trạs̄](https://github.com/sinisa632/taj-r/wiki/phrac%C3%AA%C4%81) [[ẁā"cng]] h̄ı̂ mī phụ̄̂n xākāṣ̄ nı rah̄ẁāng n̂ả læa cng h̄ı̂ phụ̄̂n xākāṣ̄ nận yæk n̂ả xxk cāk n̂ả" 
 
 7 phracêā thrng s̄r̂āng phụ̄̂n xākāṣ̄ læa thrng yæk n̂ả sụ̀ng xyū̀ tı̂ phụ̄̂n xākāṣ̄ cāk n̂ả sụ̀ng xyū̀ h̄enụ̄x phụ̄̂n xākāṣ̄ k̆ pĕn dạngnận 8 phracêā thrng reīyk phụ̄̂n xākāṣ̄ ẁā f̂ā [[mī]] welā yĕn læa welā chêā pĕn wạn thī̀ s̄xng 
 
