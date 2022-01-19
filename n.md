@@ -1,1 +1,1 @@
-# [n]()
+# [n](https://github.com/sinisa632/index/wiki/n)
