@@ -1,1 +1,1 @@
-# [[mạ]][[n]]
+# [mạ](https://github.com/sinisa632/taj-m/wiki/m%E1%BA%A1n)[[n]]
